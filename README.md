@@ -1,4 +1,4 @@
-![Sher Dias, Quality Assurance Engineer | Web, Mobile and API](assets/sher-dias-qa.svg)
+![Sher Dias, Quality Assurance Engineer | Web, Mobile and API](assets/sher-dias-qa-animated.svg)
 
 # Sher Dias | Quality Assurance Engineer
 
@@ -15,12 +15,27 @@ I combine functional, regression and exploratory testing with automation. My pri
 
 ## Selected QA projects
 
+<p align="center">
+  <a href="https://github.com/Shersirotzky/demoqa-api-tests"><img src="./assets/showcase/api.svg" width="48%" alt="DemoQA API: REST workflow, schema and business-rule checks"></a>
+  <a href="https://github.com/Shersirotzky/desafio-accenture-automa-o-de-frontEnd-"><img src="./assets/showcase/frontend.svg" width="48%" alt="DemoQA UI: UI automation, page objects and behavior specifications"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shersirotzky/autOrangeHRM"><img src="./assets/showcase/orangehrm.svg" width="48%" alt="OrangeHRM: Browser automation study for HR workflows"></a>
+  <a href="https://github.com/Shersirotzky/cypress-do-zero-a-nuvem"><img src="./assets/showcase/lab.svg" width="48%" alt="Cypress Lab: Learning fork for automation and CI concepts"></a>
+</p>
+
+<details>
+<summary>Project details and text links</summary>
+
 | Project | What it demonstrates |
 | --- | --- |
 | [DemoQA API tests](https://github.com/Shersirotzky/demoqa-api-tests) | Postman and Newman collection covering authenticated REST flows, schema checks, and matching returned ISBNs to the books selected. |
 | [DemoQA frontend automation](https://github.com/Shersirotzky/desafio-accenture-automa-o-de-frontEnd-) | Cypress, Cucumber and Page Objects. The project documents local runs and separates passing scenarios from known application defects. |
 | [OrangeHRM Cypress tests](https://github.com/Shersirotzky/autOrangeHRM) | Cypress study suite for browser-based HR workflows. |
 | [Cypress automation lab](https://github.com/Shersirotzky/cypress-do-zero-a-nuvem) | Cypress learning project covering test automation and continuous integration concepts. |
+
+</details>
 
 ## Toolkit
 
