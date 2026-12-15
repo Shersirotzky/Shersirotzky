@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sher Dias | Quality Assurance Engineer</title><desc id="desc">Purple and charcoal banner for Web, Mobile and API quality engineering.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#121018"/><stop offset="1" stop-color="#2E1951"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#B99AE6" stroke-opacity=".16"/></pattern></defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/><path fill="url(#grid)" d="M750 0h428q22 0 22 22v296q0 22-22 22H750z"/>
+<rect x="0" y="55" width="6" height="230" rx="3" fill="#B891FC"/><path d="M823 221h53l30-47h65l34-50h105" fill="none" stroke="#B891FC" stroke-opacity=".7" stroke-width="3"/>
+<g fill="#D2B7FF"><circle cx="823" cy="221" r="5"/><circle cx="906" cy="174" r="5"/><circle cx="1005" cy="124" r="5"/><circle cx="1110" cy="124" r="5"/></g>
+<text x="66" y="82" fill="#CFB5FF" font-family="monospace" font-weight="700" font-size="24" letter-spacing="2">QUALITY ENGINEERING</text>
+<text x="61" y="169" fill="#FFFFFF" font-family="system-ui,sans-serif" font-weight="750" font-size="86">Sher Dias</text>
+<text x="66" y="230" fill="#E6DAFA" font-family="system-ui,sans-serif" font-size="33">Quality Assurance Engineer</text>
+<text x="66" y="279" fill="#C8B7DE" font-family="monospace" font-size="23">WEB  /  MOBILE  /  API</text>
+</svg>
