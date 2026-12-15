@@ -37,6 +37,8 @@ I combine functional, regression and exploratory testing with automation. My pri
 
 **Languages featured in QA work:** JavaScript and TypeScript. Java and SQL are also part of my toolkit.
 
+**GitHub snapshot:** 20 public repositories as of December 15, 2026.
+
 **GitHub activity:** [Contribution history](https://github.com/Shersirotzky#contribution-graph) · [Public repositories](https://github.com/Shersirotzky?tab=repositories)
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/sherdias)
