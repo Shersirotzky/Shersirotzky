@@ -2,9 +2,14 @@
 
 # Sher Dias | Quality Assurance Engineer
 
-Based in Ceará, Brazil. I test web, mobile and API workflows, with experience in banking systems and payment journeys. My recent focus has been API testing: checking contracts, business rules, and whether the data returned matches the scenario exercised.
+## About me
 
-## Experience & focus
+![About Sher Dias: QA Engineer in Ceará, Brazil, focused on API testing, web and mobile automation, and banking workflows.](assets/about-motion.svg)
+
+<details>
+<summary>About and experience in text</summary>
+
+Based in Ceará, Brazil. I test web, mobile and API workflows, with experience in banking systems and payment journeys. My recent focus has been API testing: checking contracts, business rules, and whether the data returned matches the scenario exercised.
 
 - **ACT** · Quality assurance.
 - **GFT Technologies** · QA on banking projects, including cards, Pix with card, and legacy systems at Banco Carrefour.
@@ -12,6 +17,8 @@ Based in Ceará, Brazil. I test web, mobile and API workflows, with experience i
 - **Education** · Currently studying Systems Analysis and Development.
 
 I combine functional, regression and exploratory testing with automation. My priorities are covering business-critical flows, keeping test data predictable, and producing evidence that helps teams investigate failures.
+
+</details>
 
 ## Selected QA projects
 
@@ -65,6 +72,11 @@ I combine functional, regression and exploratory testing with automation. My pri
 
 **GitHub activity:** [Contribution history](https://github.com/Shersirotzky#contribution-graph) · [Public repositories](https://github.com/Shersirotzky?tab=repositories)
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/sherdias)
+## Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sherdias"><img src="./assets/contact/linkedin.svg" width="48%" alt="LinkedIn: Professional profile"></a>
+  <a href="https://github.com/Shersirotzky?tab=repositories"><img src="./assets/contact/github.svg" width="48%" alt="GitHub: Code and repositories"></a>
+</p>
 
 [Portfolio roadmap](PORTFOLIO-ROADMAP.md) · [Icon credits](assets/icons/NOTICE.md)
