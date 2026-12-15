@@ -1,4 +1,4 @@
-![Sher Dias, Quality Assurance Engineer | Web, Mobile and API](assets/sher-dias-qa-animated.svg)
+![Sher Dias, Quality Assurance Engineer | Web, Mobile and API](assets/sher-dias-qa-motion.svg)
 
 # Sher Dias | Quality Assurance Engineer
 
@@ -14,6 +14,8 @@ Based in Ceará, Brazil. I test web, mobile and API workflows, with experience i
 I combine functional, regression and exploratory testing with automation. My priorities are covering business-critical flows, keeping test data predictable, and producing evidence that helps teams investigate failures.
 
 ## Selected QA projects
+
+![Four QA projects](assets/showcase/section-motion.svg)
 
 <p align="center">
   <a href="https://github.com/Shersirotzky/demoqa-api-tests"><img src="./assets/showcase/api.svg" width="48%" alt="DemoQA API: REST workflow, schema and business-rule checks"></a>
@@ -39,6 +41,11 @@ I combine functional, regression and exploratory testing with automation. My pri
 
 ## Toolkit
 
+![Animated toolkit: WEB — Playwright, Cypress; API — Postman, Newman, Swagger, JSON Schema; MOBILE — Appium, WebdriverIO, BrowserStack; LANGUAGES — JavaScript, TypeScript, Java, SQL; PERFORMANCE — JMeter, Dynatrace; CI / CD — Git, GitHub Actions; WORKFLOW — Jira, Confluence](assets/toolkit-motion.svg)
+
+<details>
+<summary>Toolkit in text</summary>
+
 <img src="assets/icons/cypress.svg" width="24" height="24" alt="Cypress"> <img src="assets/icons/postman.svg" width="24" height="24" alt="Postman"> <img src="assets/icons/typescript.svg" width="24" height="24" alt="TypeScript"> <img src="assets/icons/githubactions.svg" width="24" height="24" alt="GitHub Actions">
 
 | Area | Tools |
@@ -50,9 +57,11 @@ I combine functional, regression and exploratory testing with automation. My pri
 | Performance & observability | JMeter, Dynatrace |
 | Collaboration | Jira, Confluence |
 
+</details>
+
 **Languages featured in QA work:** JavaScript and TypeScript. Java and SQL are also part of my toolkit.
 
-**GitHub snapshot:** 20 public repositories as of December 15, 2026.
+![Portfolio snapshot: 20 PUBLIC REPOSITORIES, 3 GITHUB FOLLOWERS, 4 SELECTED QA PROJECTS as of December 15, 2026](assets/portfolio-snapshot.svg)
 
 **GitHub activity:** [Contribution history](https://github.com/Shersirotzky#contribution-graph) · [Public repositories](https://github.com/Shersirotzky?tab=repositories)
 

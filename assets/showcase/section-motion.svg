@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="76" viewBox="0 0 850 76" role="img" aria-labelledby="label description">
+<title id="label">Selected QA work</title><desc id="description">Four project cards with links.</desc>
+<style>
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+
+.trace{stroke-dasharray:8 94;animation:trace 3.8s ease-in-out infinite}
+@keyframes trace{0%{stroke-dashoffset:10;opacity:0}25%,72%{opacity:1}100%{stroke-dashoffset:-105;opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important} .transient{opacity:0!important}}
+</style>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#14101e"/><stop offset="1" stop-color="#2d1948"/></linearGradient></defs>
+<rect x="1" y="1" width="848" height="74" rx="18" fill="url(#panel)" stroke="#6f5296"/>
+<text x="30" y="47" fill="#f5ecff" class="mono" font-size="22" font-weight="700">SELECTED WORK</text><path d="M250 39H618" stroke="#78599e" stroke-width="2" pathLength="100"/><path class="trace transient" d="M250 39H618" stroke="#e1bbff" stroke-width="3" pathLength="100"/><text x="817" y="46" text-anchor="end" fill="#dcc4fa" class="mono" font-size="17">4 QA PROJECTS</text>
+</svg>
