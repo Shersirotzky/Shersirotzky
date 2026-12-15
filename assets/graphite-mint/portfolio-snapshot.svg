@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="144" viewBox="0 0 850 144" role="img" aria-labelledby="label description">
+<title id="label">Portfolio snapshot</title><desc id="description">20 PUBLIC REPOSITORIES; 3 GITHUB FOLLOWERS; 4 SELECTED QA PROJECTS. December 15, 2026.</desc>
+<style>
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+
+.metric{animation:report-up .85s ease-out var(--wait) backwards}
+@keyframes report-up{from{opacity:.2;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important} .transient{opacity:0!important}}
+</style>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#14191c"/><stop offset="1" stop-color="#242c2e"/></linearGradient></defs>
+<rect x="1" y="1" width="848" height="142" rx="18" fill="url(#panel)" stroke="#47675e"/>
+<text x="28" y="31" class="mono" fill="#c4d7d0" font-size="16">PORTFOLIO SNAPSHOT</text><text x="822" y="31" class="mono" fill="#c4d7d0" font-size="16" text-anchor="end">2026-12-15</text><g class="metric" style="--wait:0.12s"><text x="142" y="81" text-anchor="middle" fill="#f1faf6" font-weight="800" font-size="55">20</text><text x="142" y="115" text-anchor="middle" fill="#bcebd9" class="mono" font-size="17">PUBLIC REPOSITORIES</text></g>
+<g class="metric" style="--wait:0.31s"><text x="425" y="81" text-anchor="middle" fill="#f1faf6" font-weight="800" font-size="55">3</text><text x="425" y="115" text-anchor="middle" fill="#bcebd9" class="mono" font-size="17">GITHUB FOLLOWERS</text></g>
+<g class="metric" style="--wait:0.5s"><text x="708" y="81" text-anchor="middle" fill="#f1faf6" font-weight="800" font-size="55">4</text><text x="708" y="115" text-anchor="middle" fill="#bcebd9" class="mono" font-size="17">SELECTED QA PROJECTS</text></g>
+</svg>
